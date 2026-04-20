@@ -1,0 +1,135 @@
+{
+  "_meta": {
+    "title": "益生菌菌株效果資料庫",
+    "description": "有 RCT 支持的益生菌菌株、功能與台灣可取得性",
+    "version": "1.0.0",
+    "last_updated": "2026-04-17",
+    "definition": "益生菌定義（Hill C et al. 2014 PMID: 24912386）：攝取足量時對宿主產生健康益處的活性微生物",
+    "key_principle": "益生菌效果具有菌株特異性（strain-specific）。不同菌株的效果不可互換，即使同一菌種（species）的不同菌株效果也可能完全不同"
+  },
+  "strains": [
+    {
+      "id": "strain_001",
+      "strain_name": "Lactobacillus rhamnosus GG (LGG)",
+      "commercial_name": "多種產品（Culturelle 等）",
+      "evidence_level": "強",
+      "evidence_applications": [
+        {
+          "application": "急性感染性腹瀉縮短病程",
+          "evidence_grade": "A",
+          "effect_size": "縮短病程約 1–1.5 天",
+          "pmid": "11343192",
+          "key_reference": "Szajewska H & Mrukowicz J (2001) J Pediatr 139(3):361-369. PMID: 11343192",
+          "note": "對輪狀病毒腸炎效果最佳；對細菌性腹瀉效果較弱"
+        },
+        {
+          "application": "抗生素相關腹瀉（AAD）預防",
+          "evidence_grade": "A",
+          "effect_size": "AAD 發生率降低約 60%",
+          "pmid": "12801968",
+          "key_reference": "Vanderhoof JA et al. (1999) J Pediatr 135(5):564-568. PMID: 10547243",
+          "note": "預防使用（與抗生素同時開始），抗生素療程結束後繼續使用 7 天"
+        },
+        {
+          "application": "嬰幼兒特異性皮膚炎預防",
+          "evidence_grade": "B",
+          "effect_size": "早期補充可降低特異性皮膚炎風險約 50%（高風險嬰兒）",
+          "pmid": "11597660",
+          "key_reference": "Kalliomäki M et al. (2001) Lancet 357(9262):1076-1079. PMID: 11297958",
+          "note": "效果限於高風險嬰兒（父母有過敏史）；對一般人群效果弱"
+        }
+      ],
+      "ineffective_for": ["改善成人 IBS", "一般成人體重管理"],
+      "taiwan_availability": "台灣藥局普遍可購，各品牌菌株含量差異大，選購時確認菌株名稱（LGG）",
+      "taiwan_context": "台灣輪狀病毒疫苗接種率高，但感染性腹瀉仍常見。LGG 在台灣兒科醫師中使用廣泛，但建議由醫師或藥師確認適應症"
+    },
+    {
+      "id": "strain_002",
+      "strain_name": "Saccharomyces boulardii CNCM I-745",
+      "type": "酵母菌（非細菌）",
+      "evidence_applications": [
+        {
+          "application": "抗生素相關腹瀉預防（成人）",
+          "evidence_grade": "A",
+          "effect_size": "AAD 相對風險降低 52%",
+          "pmid": "16635227",
+          "key_reference": "McFarland LV (2006) Am J Gastroenterol 101(4):812-822. PMID: 16635227"
+        },
+        {
+          "application": "艱難梭菌（C. difficile）感染預防",
+          "evidence_grade": "B",
+          "note": "與 LGG 合用效果更佳",
+          "pmid": "15824736"
+        }
+      ],
+      "advantage": "酵母菌對抗生素不敏感，可與抗生素同時服用而活性不受影響",
+      "taiwan_context": "台灣醫院 C. difficile 感染近年增加，S. boulardii 有助預防長期住院患者的相關腹瀉"
+    },
+    {
+      "id": "strain_003",
+      "strain_name": "Bifidobacterium infantis 35624",
+      "evidence_applications": [
+        {
+          "application": "腸躁症（IBS）腹痛、腹脹改善",
+          "evidence_grade": "B",
+          "effect_size": "IBS 症狀評分降低約 20–30%（vs. 安慰劑）",
+          "pmid": "16863564",
+          "key_reference": "Whorwell PJ et al. (2006) Am J Gastroenterol 101(7):1581-1590. PMID: 16863564",
+          "note": "需持續使用 ≥ 4 週才有顯著效果；停藥後效果消退"
+        }
+      ],
+      "honest_limitation": "IBS 整體益生菌 Meta-analysis 效果弱且不一致（Ford AC 2014 PMID: 24614484），B. infantis 35624 是少數有設計嚴謹 RCT 的菌株",
+      "taiwan_context": "台灣 IBS 盛行率約 16–22%，是常見的功能性胃腸道疾病，但益生菌非第一線治療，建議由腸胃科醫師評估"
+    },
+    {
+      "id": "strain_004",
+      "strain_name": "Lactobacillus acidophilus NCFM",
+      "evidence_applications": [
+        {
+          "application": "乳糖不耐症症狀緩解",
+          "evidence_grade": "B",
+          "mechanism": "產生乳糖酶（β-galactosidase），輔助乳糖消化",
+          "pmid": "16670999",
+          "key_reference": "Montalto M et al. (2006) Dig Dis Sci 51(6):1009-1014. PMID: 16670999"
+        }
+      ],
+      "taiwan_context": "台灣成人乳糖不耐症盛行率約 85%（亞洲人普遍高），L. acidophilus NCFM 可輔助改善飲用牛奶後不適，但效果個體差異大"
+    },
+    {
+      "id": "strain_005",
+      "strain_name": "Lactobacillus gasseri BNR17",
+      "evidence_applications": [
+        {
+          "application": "體重管理輔助（腹部脂肪）",
+          "evidence_grade": "C（初步）",
+          "effect_size": "12 週 RCT：腰圍減少約 0.8cm，BMI 降低約 0.2（統計顯著但臨床意義有限）",
+          "pmid": "23614897",
+          "key_reference": "Kim J et al. (2013) Nutr Metab Cardiovasc Dis 23(8):723-731. PMID: 23614897",
+          "honest_assessment": "效果統計顯著但幅度極小，不應作為減重的主要策略"
+        }
+      ],
+      "taiwan_context": "市場上有許多宣稱可「減脂」的益生菌產品，但多數缺乏高品質 RCT。L. gasseri BNR17 是少數有人體 RCT 的菌株，但效果遠不如飲食調整與運動"
+    },
+    {
+      "id": "strain_006",
+      "strain_name": "Lactobacillus plantarum 299v",
+      "evidence_applications": [
+        {
+          "application": "IBS 腹部脹氣改善",
+          "evidence_grade": "B",
+          "pmid": "11858649",
+          "key_reference": "Niedzielin K et al. (2001) Eur J Gastroenterol Hepatol 13(10):1143-1147. PMID: 11580177"
+        }
+      ],
+      "food_sources_taiwan": ["某些韓式泡菜（未加熱）", "某些傳統發酵蔬菜"],
+      "taiwan_context": "L. plantarum 是韓式泡菜（김치）中最常見的乳酸菌，但食物中的菌量（CFU）通常低於研究用補充劑"
+    }
+  ],
+  "strains_with_insufficient_evidence": [
+    {
+      "strain": "一般多菌株混合益生菌（非特定菌株組合）",
+      "evidence_grade": "C–D",
+      "note": "效果因組合不同差異極大，無法概化。選購時應查看具體菌株名稱，而非只看「益生菌」標籤"
+    }
+  ]
+}

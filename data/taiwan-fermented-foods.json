@@ -1,0 +1,118 @@
+{
+  "_meta": {
+    "title": "台灣傳統發酵食品資料庫",
+    "description": "台灣常見發酵食品的活菌含量、加工狀態與健康相關特性",
+    "version": "1.0.0",
+    "last_updated": "2026-04-17",
+    "critical_distinction": "發酵食品不等於益生菌食品。加熱、高鹽、高酸、高酒精環境均可殺死活菌"
+  },
+  "fermented_foods": [
+    {
+      "id": "food_001",
+      "name_zh": "台式優格（市售冷藏）",
+      "name_en": "Taiwan-style Yogurt",
+      "fermentation_type": "乳酸發酵",
+      "live_cultures": true,
+      "main_organisms": ["Lactobacillus bulgaricus", "Streptococcus thermophilus"],
+      "typical_cfu_per_g": "10⁸–10⁹",
+      "health_relevant": true,
+      "conditions_for_live_cultures": "未加熱、冷藏保存（4°C）、在效期內",
+      "nutrition_notes": {
+        "protein_per_100g_g": "3.5–10（希臘優格最高）",
+        "calcium_mg_per_100g": "110–150",
+        "probiotics_claim": "活性益生菌數量視品牌而異，選購時確認「活性益生菌」標示"
+      },
+      "taiwan_context": "台灣優格市場快速成長，本地品牌（味全、光泉）已達穩定品質。購買時選擇標示「含活性益生菌」且冷藏陳列的產品"
+    },
+    {
+      "id": "food_002",
+      "name_zh": "韓式泡菜（未加熱）",
+      "name_en": "Kimchi (unpasteurized)",
+      "fermentation_type": "乳酸自然發酵",
+      "live_cultures": "視加工方式而定",
+      "main_organisms": ["Lactobacillus plantarum", "Lactobacillus brevis", "Leuconostoc mesenteroides"],
+      "typical_cfu_per_g": "10⁶–10⁹（新鮮自製）",
+      "warning": "市售瓶裝泡菜多經殺菌處理，活菌含量極低或為零",
+      "live_culture_condition": "自製或冷藏未殺菌泡菜；加熱炒菜後活菌全部死亡",
+      "nutrition_notes": {
+        "sodium_mg_per_100g": "約 500–700",
+        "fiber_g_per_100g": "約 2–3",
+        "vitamin_k_ug_per_100g": "約 43"
+      },
+      "taiwan_context": "台灣韓式料理普及，超市有多種韓式泡菜選擇，但多數是殺菌瓶裝產品。自製或購買未殺菌冷藏泡菜才含活性乳酸菌"
+    },
+    {
+      "id": "food_003",
+      "name_zh": "味噌（未煮過）",
+      "name_en": "Miso (uncooked)",
+      "fermentation_type": "麴菌（Aspergillus oryzae）+ 乳酸菌發酵",
+      "live_cultures": "生味噌含活菌；加熱後死亡",
+      "main_organisms": ["Aspergillus oryzae（麴菌）", "Lactobacillus spp."],
+      "cooking_impact": "加熱超過 65°C（如煮味噌湯）會殺死大多數活菌",
+      "nutrition_notes": {
+        "protein_g_per_100g": "11",
+        "sodium_mg_per_100g": "3,700（鈉含量極高）",
+        "isoflavones_mg_per_100g": "約 42"
+      },
+      "health_consideration": "味噌鈉含量極高，每日攝取應控制在 10–15g（一小匙）以內，以日式傳統用量為準",
+      "taiwan_context": "台灣日式料理普及，味噌湯是常見配菜。但台式味噌湯通常加熱，活菌效果主要來自大豆異黃酮等其他成分"
+    },
+    {
+      "id": "food_004",
+      "name_zh": "天然釀造醋（蘋果醋、糙米醋）",
+      "name_en": "Natural Brewed Vinegar",
+      "fermentation_type": "乙酸發酵（醋酸菌）",
+      "live_cultures": false,
+      "reason_no_live_cultures": "市售醋均經殺菌處理（高溫或 UV）以延長保存期限",
+      "health_claims_reality": "部分品牌宣稱「活性醋酸菌」，但台灣市售醋幾乎均為殺菌產品，此聲明需查看具體製程",
+      "actual_health_benefits": {
+        "blood_glucose": "進餐前飲用稀釋醋（1–2 大匙）可降低餐後血糖 10–15%",
+        "evidence_grade": "B",
+        "pmid": "19469536",
+        "mechanism": "醋酸抑制 α-澱粉酶，延緩澱粉消化"
+      },
+      "nutrition_notes": {
+        "calories_per_15ml": "約 3–5 kcal",
+        "acidity_percent": "4–8%"
+      },
+      "taiwan_context": "台灣水果醋（鳳梨醋、梅醋）文化盛行，但多含大量添加糖（每 100ml 糖分 15–30g），健康效益被糖分抵消"
+    },
+    {
+      "id": "food_005",
+      "name_zh": "臭豆腐（傳統發酵）",
+      "name_en": "Stinky Tofu (Fermented)",
+      "fermentation_type": "自然複合發酵（多種菌種）",
+      "live_cultures": "傳統生臭豆腐含活菌；油炸後全部死亡",
+      "common_forms_in_taiwan": ["油炸臭豆腐（街頭小吃）", "紹興酒漬臭豆腐（冷盤）", "麻辣鍋臭豆腐（煮過）"],
+      "health_notes": "油炸和煮過的臭豆腐無活菌效益；高溫油炸增加氧化脂肪攝取；但臭豆腐本身是高品質植物蛋白來源",
+      "protein_per_100g_g": "約 13",
+      "taiwan_unique": "臭豆腐是台灣夜市最具代表性的食物，屬台灣非物質文化遺產的一部分",
+      "taiwan_context": "台灣油炸臭豆腐作為益生菌來源的說法無科學依據（油炸溫度 170–190°C 遠超活菌耐受）；享用臭豆腐以飲食文化體驗為主"
+    },
+    {
+      "id": "food_006",
+      "name_zh": "豆腐乳（腐乳）",
+      "name_en": "Fermented Tofu (Fuyu)",
+      "fermentation_type": "黴菌（Actinomucor elegans）+ 鹽漬發酵",
+      "live_cultures": "含活性黴菌，但非傳統定義的益生菌",
+      "nutrition_notes": {
+        "sodium_mg_per_piece": "約 200–350（每塊 20g）",
+        "protein_g_per_100g": "11",
+        "vitamin_b12_presence": "含維生素 B12（發酵產生），對素食者有意義"
+      },
+      "taiwan_context": "台灣素食文化中，豆腐乳是重要的維生素 B12 和蛋白質來源，但鈉含量高，每餐建議不超過 1–2 塊"
+    },
+    {
+      "id": "food_007",
+      "name_zh": "康普茶（紅茶菌）",
+      "name_en": "Kombucha",
+      "fermentation_type": "SCOBY（細菌與酵母共生體）發酵",
+      "live_cultures": "含活性酵母菌和乳酸菌",
+      "evidence_grade": "C–D",
+      "honest_assessment": "康普茶的健康聲明（「解毒」、「抗癌」）超出現有科學證據範圍，目前主要為動物實驗和觀察性研究，缺乏人體 RCT",
+      "known_risks": ["自製康普茶若不當發酵可能產生有害成分", "酒精含量約 0.5–3%"],
+      "pmid_review": "22591682",
+      "taiwan_context": "康普茶在台灣健康食品市場近年快速成長，但消費者需注意：目前無足夠人體 RCT 支持其廣泛健康聲明"
+    }
+  ]
+}

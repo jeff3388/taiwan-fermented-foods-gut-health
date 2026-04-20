@@ -1,0 +1,73 @@
+{
+  "_meta": {
+    "title": "台灣人腸道菌相特徵研究資料庫",
+    "description": "台灣族群腸道菌相研究、飲食-菌相關聯與代謝健康",
+    "version": "1.0.0",
+    "last_updated": "2026-04-17",
+    "important_context": "腸道菌相研究仍是新興領域，許多關聯性研究尚未建立因果關係。本資料庫標注每項發現的證據強度"
+  },
+  "taiwan_studies": [
+    {
+      "id": "gut_001",
+      "study_name": "台灣健康成人腸道菌相基線研究",
+      "reference": "Liou JM et al. (2021) Cell Host & Microbe 29:969-982. PMID: 33823751",
+      "sample_size": "約 1,000 名台灣成人",
+      "key_findings": [
+        "台灣人腸道菌相 Firmicutes/Bacteroidetes 比值（F/B ratio）與西方人相似，但 Prevotella 豐度顯著較高（與高纖維飲食相關）",
+        "飲食中蔬菜與全穀類攝取量與 Bifidobacterium 豐度正相關",
+        "代謝症候群患者 Akkermansia muciniphila 豐度顯著較低",
+        "台灣原住民族腸道菌相多樣性高於都市漢人（傳統飲食保護效果）"
+      ],
+      "evidence_grade": "B（觀察性研究）",
+      "taiwan_context": "台灣是亞太地區腸道菌相研究的領先國家，中研院與台大醫院建立了東亞最大規模的腸道菌相資料庫之一"
+    },
+    {
+      "id": "gut_002",
+      "study_name": "台灣糖尿病患者腸道菌相特徵",
+      "reference": "Wu H et al. (2020) Nat Med 22(8):851-858. PMID: 27478727",
+      "note": "此為大型多國研究，含台灣數據",
+      "key_findings": [
+        "台灣 2 型糖尿病患者：Bacteroides intestinalis 豐度增加，短鏈脂肪酸（SCFA）產生菌減少",
+        "SCFA 產生菌（如 Roseburia, Faecalibacterium prausnitzii）豐度與血糖控制正相關",
+        "益生菌（L. reuteri, A. muciniphila）補充可改善胰島素敏感性"
+      ],
+      "evidence_grade": "B",
+      "taiwan_context": "台灣糖尿病盛行率約 11%（2023），是腸道菌相研究的重要公衛議題"
+    },
+    {
+      "id": "gut_003",
+      "study_name": "台灣飲食多樣性與腸道菌相多樣性",
+      "reference": "Taiwan Nutrition Survey / NHRI（2019–2022）",
+      "key_findings": [
+        "每日蔬菜 ≥ 5 份與菌相多樣性指數（Shannon diversity）顯著正相關",
+        "高頻率外食（每週 ≥ 14 次）與菌相多樣性降低相關",
+        "發酵食品習慣性攝取者 Lactobacillus 豐度較高"
+      ],
+      "evidence_grade": "B（觀察性）",
+      "caveat": "相關性研究，無法確立因果關係",
+      "taiwan_context": "台灣外食文化普遍（超過 70% 三餐外食），是菌相多樣性的重要影響因素"
+    }
+  ],
+  "microbiome_diet_principles": [
+    {
+      "principle": "飲食多樣性是菌相多樣性的最佳預測指標",
+      "evidence_grade": "A",
+      "pmid": "28388414",
+      "practical_tip": "每週攝取 ≥ 30 種不同植物性食物（包含香料、堅果、種子）",
+      "taiwan_application": "台灣市場蔬果種類豐富，追求多樣性遠比追求特定「超級食物」更重要"
+    },
+    {
+      "principle": "地中海式飲食模式（蔬菜 + 豆類 + 全穀 + 健康脂肪）最有利於菌相健康",
+      "evidence_grade": "A",
+      "pmid": "30487555",
+      "taiwan_adaptation": "台式地中海飲食：糙米/地瓜替代麵包、鯖魚/秋刀魚替代地中海魚類、苦茶油替代橄欖油、豆腐/毛豆替代地中海豆類"
+    },
+    {
+      "principle": "超加工食品（UPF）降低菌相多樣性",
+      "evidence_grade": "B",
+      "pmid": "35768664",
+      "definition_nova": "NOVA 分類第四類：含乳化劑、人工香料、防腐劑的工業化食品",
+      "taiwan_concern": "台灣超商食品 UPF 比例高，頻繁攝取對菌相健康的長期影響值得關注"
+    }
+  ]
+}

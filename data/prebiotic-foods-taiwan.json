@@ -1,0 +1,96 @@
+{
+  "_meta": {
+    "title": "台灣益生元食物資料庫",
+    "description": "益生元（Prebiotics）的定義、台灣食物來源與腸道菌相效果",
+    "version": "1.0.0",
+    "last_updated": "2026-04-17",
+    "definition": "益生元（Gibson GR et al. 2017 PMID: 28524734）：被宿主腸道微生物選擇性利用、對健康產生益處的底物",
+    "key_types": ["菊糖（Inulin）", "果寡糖（FOS）", "半乳寡糖（GOS）", "抗性澱粉（RS）", "果膠（Pectin）"]
+  },
+  "prebiotic_foods": [
+    {
+      "id": "pre_001",
+      "food_zh": "牛蒡",
+      "food_en": "Burdock Root",
+      "prebiotic_type": "菊糖（Inulin）+ 果寡糖（FOS）",
+      "inulin_content_g_per_100g": "3.5–4.3",
+      "common_uses_taiwan": ["牛蒡茶", "牛蒡排骨湯", "牛蒡炒肉絲"],
+      "fiber_total_g_per_100g": 3.3,
+      "evidence_grade": "B",
+      "pmid": "28765272",
+      "taiwan_context": "牛蒡是台灣最重要的菊糖來源之一，尤其在台南、雲林大量種植。「牛蒡茶」是台灣超商和便利商店常見的健康飲品，但沖泡飲品中菊糖含量低於直接食用牛蒡"
+    },
+    {
+      "id": "pre_002",
+      "food_zh": "洋蔥",
+      "food_en": "Onion",
+      "prebiotic_type": "果寡糖（FOS）+ 菊糖",
+      "fos_content_g_per_100g": "2.0–6.0",
+      "evidence_grade": "A",
+      "pmid": "17424219",
+      "taiwan_context": "洋蔥是台灣烹飪基礎食材，恆春半島（屏東）是台灣洋蔥主要產區（每年3–5月盛產）。生洋蔥的益生元含量高於煮熟洋蔥（加熱部分降解 FOS）"
+    },
+    {
+      "id": "pre_003",
+      "food_zh": "地瓜（番薯）",
+      "food_en": "Sweet Potato",
+      "prebiotic_type": "抗性澱粉（RS3，冷卻後）+ 果膠",
+      "resistant_starch_g_per_100g": "2–5（煮熟冷卻後）",
+      "glycemic_index": "50–65（烤/蒸，中 GI）",
+      "evidence_grade": "B",
+      "pmid": "30954330",
+      "taiwan_context": "地瓜是台灣最重要的傳統主食之一，被衛福部列入每日建議攝取的蔬菜。冷卻後的地瓜（涼拌、便當冷藏後）抗性澱粉含量顯著提高，對腸道菌相更有益"
+    },
+    {
+      "id": "pre_004",
+      "food_zh": "香蕉（微熟，略帶青色）",
+      "food_en": "Banana (slightly unripe)",
+      "prebiotic_type": "抗性澱粉（RS2）",
+      "resistant_starch_g_per_100g": "5–8（未熟）vs 1–3（全熟）",
+      "note": "越熟的香蕉抗性澱粉越低（轉化為一般澱粉），但 GI 也越高",
+      "evidence_grade": "B",
+      "pmid": "30010907",
+      "taiwan_context": "台灣是香蕉重要產區（旗山、美濃），台灣特有品種（北蕉）略帶澀味，通常在微熟階段食用，此時抗性澱粉含量較高"
+    },
+    {
+      "id": "pre_005",
+      "food_zh": "燕麥",
+      "food_en": "Oats",
+      "prebiotic_type": "β-葡聚醣（β-glucan）",
+      "beta_glucan_g_per_100g": "3.5–5.5",
+      "evidence_grade": "A",
+      "pmid": "17524546",
+      "additional_benefits": ["降低 LDL 膽固醇（FDA 認可的健康聲明）", "延緩胃排空、增加飽足感"],
+      "taiwan_context": "燕麥在台灣超商與早餐市場快速成長，是台灣素食者和健康意識族群的早餐首選。建議選擇原片燕麥（rolled oats）而非即溶燕麥粉（加工度高，β-葡聚醣含量較低）"
+    },
+    {
+      "id": "pre_006",
+      "food_zh": "蒜頭（大蒜）",
+      "food_en": "Garlic",
+      "prebiotic_type": "果寡糖（FOS）+ 菊糖",
+      "fos_content_g_per_100g": "9–16",
+      "evidence_grade": "B",
+      "pmid": "20234030",
+      "taiwan_context": "大蒜是台灣料理不可缺少的基礎香料，雲林縣是台灣蒜頭最大產區。生蒜的 FOS 含量高於熟蒜（加熱降解），但生蒜對腸胃較刺激，不建議空腹食用"
+    },
+    {
+      "id": "pre_007",
+      "food_zh": "毛豆（黃豆）",
+      "food_en": "Edamame / Soybean",
+      "prebiotic_type": "半乳寡糖（GOS）+ 果膠",
+      "gos_content_note": "大豆含 raffinose 和 stachyose（半乳寡糖家族），是腸道菌的良好底物（也是豆類產氣的原因）",
+      "evidence_grade": "B",
+      "taiwan_context": "毛豆是台灣重要出口農產品（雲林、嘉義），也是台灣居酒屋和超商最普及的小菜之一。毛豆同時提供優質植物蛋白（約 11g/100g）和益生元"
+    }
+  ],
+  "synbiotic_concept": {
+    "description": "益生菌（Probiotics）+ 益生元（Prebiotics）= 共生製劑（Synbiotics）",
+    "taiwan_practical_examples": [
+      "無糖優格 + 香蕉（略青）：活菌 + 抗性澱粉",
+      "無糖優格 + 燕麥：活菌 + β-葡聚醣",
+      "韓式泡菜（未加熱）+ 糙米：乳酸菌 + 抗性澱粉（冷飯）"
+    ],
+    "evidence_grade": "B",
+    "rationale": "益生元提供益生菌的「食物」，可提高益生菌在腸道中的存活率與定植能力"
+  }
+}
