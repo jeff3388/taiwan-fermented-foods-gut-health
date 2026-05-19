@@ -60,6 +60,14 @@
 - **IBS 研究**：Ford AC et al. (2014) Am J Gastroenterol. **PMID: 24614484**
 - **台灣腸道菌研究**：Chen MF et al. (2021) Gut Microbes. PMID: 33823751
 
+## 相關工具（Interactive Tools）
+
+本資料庫的台灣發酵食品與腸道菌相科學，已整合至 [MetaboLab](https://metabolab.tw) 的互動工具中：
+
+- 🥗 **[211 餐盤計算機](https://metabolab.tw/calculators/211-meal-plan)**：將台灣傳統發酵食品（豆腐乳、味噌、泡菜、天貝）整合進日常飲食框架，作為蛋白質和益生菌的雙重來源。
+- 💪 **[蛋白質需求計算機](https://metabolab.tw/calculators/protein-needs)**：評估以發酵豆製品（豆腐、天貝、納豆）為主要蛋白質來源時，是否能達到每日蛋白質目標。
+- 💧 **[每日飲水量計算機](https://metabolab.tw/calculators/water-intake)**：腸道健康與充足水分密切相關——益生元纖維在結腸發酵過程需要足夠水分協助腸道蠕動，減少便秘風險。
+
 ## License
 
 MIT © taiwan-fermented-foods-gut-health contributors
